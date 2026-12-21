@@ -1,7 +1,9 @@
 {
     "name": "hnhdigital-os/laravel-search-components",
     "description": "Search view components.",
-    "keywords": ["laravel"],
+    "keywords": [
+        "laravel"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -11,13 +13,13 @@
     ],
     "require": {
         "php": "^8.0",
-        "laravel/framework": "^9.21|^10.0",
+        "laravel/framework": "^9.21|^10.0|^11.0|^12.0|^13.0",
         "hnhdigital-os/laravel-html-generator": "^3.0",
         "hnhdigital-os/laravel-html-builder": "^3.0",
         "hnhdigital-os/laravel-model-search": "^3.0"
     },
     "require-dev": {
-        "orchestra/testbench": "^7.0|^8.0",
+        "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0|^11.0",
         "phpunit/phpunit": "^9.3"
     },
     "autoload": {
@@ -39,5 +41,5 @@
         "sort-packages": true
     },
     "prefer-stable": true,
-    "minimum-stability" : "dev"
+    "minimum-stability": "dev"
 }
